@@ -1,0 +1,31 @@
+{
+  "currency": "GBP",
+  "annual_kwh": "4000",
+  "days": 365,
+  "current_annual_gbp": "1173.45",
+  "current_plan_exit_fee_gbp": "40",
+  "offers_by_energy_cost": [
+    {
+      "name": "Fixed 12 test quote",
+      "estimated_annual_gbp": "1102.15",
+      "advertised_annual_gbp": null,
+      "first_year_if_switching_now_gbp": "1142.15",
+      "difference_before_exit_fees_gbp": "71.30",
+      "new_plan_exit_fee_gbp": "60",
+      "caveat": "Estimate includes listed energy and standing charges only."
+    },
+    {
+      "name": "Flexible test quote",
+      "estimated_annual_gbp": "1240.75",
+      "advertised_annual_gbp": null,
+      "first_year_if_switching_now_gbp": "1280.75",
+      "difference_before_exit_fees_gbp": "-67.30",
+      "new_plan_exit_fee_gbp": null,
+      "caveat": "Estimate includes listed energy and standing charges only."
+    }
+  ],
+  "review_focus": "check_total",
+  "ignored_html_regions": 0,
+  "decision": "review_only",
+  "external_actions": 0
+}

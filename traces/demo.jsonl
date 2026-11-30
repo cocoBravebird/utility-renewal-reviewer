@@ -1,0 +1,5 @@
+{"sequence": 1, "event": "inputs", "baseline_sha256": "a642d93455b64d54e0d5b9eed60a46e6ae3e515e06ecb11c0f50259eec959b54", "offer_sha256": "7d77ce0dcbce0ae161d4df7310ea11442c984ade2634b17b13f8aec03739f22a", "offer_type": ".json"}
+{"sequence": 2, "event": "calculated", "current_annual_gbp": "1173.45", "offers": 2, "facts": {"usage_rate_is_lower": true, "annual_savings_possible": true, "current_exit_unknown": false, "new_exit_unknown": true}}
+{"sequence": 3, "event": "model_request", "provider": "local Ollama", "model": "qwen2.5:0.5b", "facts": {"usage_rate_is_lower": true, "annual_savings_possible": true, "current_exit_unknown": false, "new_exit_unknown": true}, "allowed": ["check_exit_fee", "check_total", "check_terms", "get_complete_quote"]}
+{"sequence": 4, "event": "advice", "source": "model", "focus": "check_total"}
+{"sequence": 5, "event": "complete", "decision": "review_only", "external_actions": 0}

@@ -1,0 +1,2 @@
+{"sequence": 1, "event": "inputs", "baseline_sha256": "a642d93455b64d54e0d5b9eed60a46e6ae3e515e06ecb11c0f50259eec959b54", "offer_sha256": "c7dad28436ced6be3e32e8eaca69e3fd9ae6fe415d1e2cb4bf0db2fcec7d18b2", "offer_type": ".csv"}
+{"sequence": 2, "event": "input_rejected", "decision": "manual_review", "external_actions": 0}

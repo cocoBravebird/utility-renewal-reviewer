@@ -1,0 +1,16 @@
+{
+  "currency": "GBP",
+  "offers": [
+    {
+      "name": "Fixed 12 test quote",
+      "unit_p_per_kwh": 22.9,
+      "standing_p_per_day": 51,
+      "exit_fee_gbp": 60
+    },
+    {
+      "name": "Flexible test quote",
+      "unit_p_per_kwh": 26,
+      "standing_p_per_day": 55
+    }
+  ]
+}

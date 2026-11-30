@@ -1,0 +1,10 @@
+{
+  "currency": "GBP",
+  "annual_kwh": 4000,
+  "current": {
+    "name": "Current plan",
+    "unit_p_per_kwh": 24.5,
+    "standing_p_per_day": 53,
+    "exit_fee_gbp": 40
+  }
+}
